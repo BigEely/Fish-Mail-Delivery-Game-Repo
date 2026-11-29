@@ -24,7 +24,7 @@ public class Delivery: MonoBehaviour
     {
         if (package_spawned)
         {
-            Debug.Log("Package Spawned");
+            //Debug.Log("Package Spawned");
             Vector2 package_location = package.GetLocation();
             SetDestination(package_location.x, package_location.y);
         }

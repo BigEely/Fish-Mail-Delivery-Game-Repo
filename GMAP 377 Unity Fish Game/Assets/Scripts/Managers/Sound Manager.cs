@@ -13,6 +13,8 @@ public enum SoundType //To add more sounds, make more enums below and give type 
     SampleType1,
     SampleType2
     */
+    TitleMusic,
+    GameMusic,
 }
 
 [RequireComponent(typeof(AudioSource))]
@@ -22,7 +24,7 @@ public class SoundManager : MonoBehaviour
     [Header("To add more sounds, make more enums\n in script and give type and audio\n clip in inspector respectfully.")]
     [SerializeField] private SoundList[] soundList;
     public static SoundManager instance;
-    private AudioSource audioSource;
+    [SerializeField] AudioSource audioSource;
 
     [Header("BG Music Settings")]
     [SerializeField] private AudioSource loopingAudioSource; //Used for BG music
@@ -43,7 +45,6 @@ public class SoundManager : MonoBehaviour
         instance = this;
 
         DontDestroyOnLoad(gameObject);
-        audioSource = GetComponent<AudioSource>();
     }
 
     public static void PlaySound(SoundType sound, float volume = 1) 
