@@ -53,4 +53,10 @@ public class UIBridgeScript : MonoBehaviour
         GameManager.instance.WipeData();
     }
 
+    public void QuitGame()
+    {
+        Application.Quit();
+    }
+
+
 }
