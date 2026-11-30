@@ -47,7 +47,6 @@ public class GameManager : MonoBehaviour
         }
         instance = this;
         DontDestroyOnLoad(gameObject);
-
         StartUpGame();
         LoadGame(); //Delete if no save system
     }
@@ -55,6 +54,10 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         previousState = currentGameState;
+        if (currentGameState == GameState.mainMenu)
+        {
+            StartCoroutine(SoundManager.MusicTransition(SoundType.TitleMusic));
+        }
     }
 
     private void OnEnable()
@@ -115,11 +118,11 @@ public class GameManager : MonoBehaviour
         switch (newGameState)
         {
             case GameState.mainMenu:
-                //StartCoroutine(SoundManager.MusicTransition(SoundType._Insert Menu Music_));
+                StartCoroutine(SoundManager.MusicTransition(SoundType.TitleMusic));
                 SaveGame();
                 break;
             case GameState.game:
-                //StartCoroutine(SoundManager.MusicTransition(SoundType._Insert Game Music_));
+                //StartCoroutine(SoundManager.MusicTransition(SoundType.GameMusic));
                 hasCalculated = false;
                 SaveGame();
                 break;
@@ -132,7 +135,7 @@ public class GameManager : MonoBehaviour
 
                 break;
             case GameState.pause:
-                //SoundManager.onPauseMusic(); UNCOMMENT WHEN SOUND IS IMPLEMENTED
+                SoundManager.onPauseMusic();
                 break;
         }
     }
@@ -151,7 +154,7 @@ public class GameManager : MonoBehaviour
 
     public void Unpause(GameState previousState)
     {
-        //SoundManager.onUnpauseMusic(); UNCOMMENT WHEN SOUND IS IMPLEMENTED
+        SoundManager.onUnpauseMusic();
         switchState(previousState);
         Time.timeScale = 1f;
     }

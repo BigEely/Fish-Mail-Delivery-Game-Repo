@@ -95,13 +95,13 @@ public class ShopScript : MonoBehaviour
 
     private void UpdateButtons()
     {
-        TotalFishFlakesObj.GetComponent<TextMeshProUGUI>().text = $"{GameManager.instance.TotalFishFlakes} FishFlakes";
+        TotalFishFlakesObj.GetComponent<TextMeshProUGUI>().text = $"{GameManager.instance.TotalFishFlakes}";
 
         int swimSpeedPrice = 100 * (GameManager.instance.BaseSwimSpeedLevel * 2);
         int fastSwimPrice = 100 * (GameManager.instance.FastSwimSpeedLevel * 2);
         int maxStaminaPrice = 100 * (GameManager.instance.MaxStaminaLevel * 2);
-        swimSpeedObj.GetComponent<TextMeshProUGUI>().text = $"Swim Speed ({GameManager.instance.BaseSwimSpeedLevel}/{BaseSwimSpeedMaxUpgradeLevel})\n {swimSpeedPrice} Fish Flakes";
-        fastSwimSpeedObj.GetComponent<TextMeshProUGUI>().text = $"Fast Swim Speed ({GameManager.instance.FastSwimSpeedLevel}/{FastSwimSpeedUpgradeMaxLevel})\n {fastSwimPrice} Fish Flakes";
-        maxStaminaObj.GetComponent<TextMeshProUGUI>().text = $"Max Stamina ({GameManager.instance.MaxStaminaLevel}/{MaxStaminaUpgradeLevel})\n {maxStaminaPrice} Fish Flakes";
+        swimSpeedObj.GetComponent<TextMeshProUGUI>().text = $"({GameManager.instance.BaseSwimSpeedLevel}/{BaseSwimSpeedMaxUpgradeLevel})\n {swimSpeedPrice} Fish Flakes";
+        fastSwimSpeedObj.GetComponent<TextMeshProUGUI>().text = $"({GameManager.instance.FastSwimSpeedLevel}/{FastSwimSpeedUpgradeMaxLevel})\n {fastSwimPrice} Fish Flakes";
+        maxStaminaObj.GetComponent<TextMeshProUGUI>().text = $"({GameManager.instance.MaxStaminaLevel}/{MaxStaminaUpgradeLevel})\n {maxStaminaPrice} Fish Flakes";
     }
 }
