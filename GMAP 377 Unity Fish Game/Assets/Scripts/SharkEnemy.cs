@@ -28,6 +28,7 @@ public class SharkEnemy: MonoBehaviour
 
     void Update()
     {
+        transform.position = new Vector3(transform.position.x, transform.position.y, 0f);
         timer -= Time.deltaTime;
         if (cooldown <= 0f)
         {

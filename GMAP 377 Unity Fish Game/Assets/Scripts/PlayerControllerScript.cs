@@ -39,10 +39,7 @@ public class PlayerControllerScript : MonoBehaviour
     private void Update()
     {
         transform.position = new Vector3(transform.position.x, transform.position.y, 0f);
-        if (player_state.GetTimer() <= 2.0f)
-        {
-            Swimming();
-        }
+        Swimming();
         Weight();
         stamina = staminaBarScript.GetStamina();
     }
