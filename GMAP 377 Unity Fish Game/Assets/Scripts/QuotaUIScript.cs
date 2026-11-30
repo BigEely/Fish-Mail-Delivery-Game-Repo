@@ -1,6 +1,4 @@
-using System.Linq;
 using TMPro;
-using UnityEditor.Rendering;
 using UnityEngine;
 
 public class QuotaUIScript : MonoBehaviour
