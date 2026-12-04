@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Quota: MonoBehaviour
@@ -24,10 +25,17 @@ public class Quota: MonoBehaviour
     {
         if (!quota_done)
         {
-            if ((completed[0] >= goal[0]) && (completed[1] >= goal[1]) && (completed[2] >= goal[2]))
+            //if ((completed[0] >= goal[0]) && (completed[1] >= goal[1]) && (completed[2] >= goal[2])) //Not working as intended
+            if(packagesDelivered >= 3) //Temp solution
             {
                 quota_done = true;
             }
+        }
+        if (quota_done)
+        {
+            GameManager.instance.switchState(GameManager.GameState.endOfDay);
+            ResetQuota();
+            quota_done = false;
         }
     }
 

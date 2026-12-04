@@ -20,12 +20,14 @@ public class UIBridgeScript : MonoBehaviour
     public void PlayGame()
     {
         GameManager.instance.switchState(GameManager.GameState.game);
+        GameManager.instance.Unpause(GameManager.GameState.game);
         LoadScene("GamePlayScene");
     }
 
     public void ToTitleScene()
     {
         GameManager.instance.switchState(GameManager.GameState.mainMenu);
+        GameManager.instance.Unpause(GameManager.GameState.mainMenu);
         LoadScene("TitleScene");
     }
 

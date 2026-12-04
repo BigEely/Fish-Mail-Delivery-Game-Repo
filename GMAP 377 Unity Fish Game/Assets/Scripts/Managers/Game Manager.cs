@@ -154,9 +154,9 @@ public class GameManager : MonoBehaviour
 
     public void Unpause(GameState previousState)
     {
-        SoundManager.onUnpauseMusic();
-        switchState(previousState);
         Time.timeScale = 1f;
+        switchState(previousState);
+        SoundManager.onUnpauseMusic();
     }
     #endregion
 

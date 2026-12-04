@@ -11,7 +11,7 @@ public class PlayerState: MonoBehaviour
 
     void Update()
     {
-        Debug.Log(player_state);
+        //Debug.Log(player_state);
         if (timer < 0f)
         {
             timer = 0f;

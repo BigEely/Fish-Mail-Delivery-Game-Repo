@@ -16,6 +16,7 @@ public class DayTimer : MonoBehaviour
         if (!timer_ended)
         {
             timer -= Time.deltaTime;
+            GameManager.instance.timeRemaining = ((int)timer);
             if (timer <= 0f)
             {
                 timer = 0f;

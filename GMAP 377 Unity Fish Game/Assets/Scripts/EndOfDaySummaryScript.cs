@@ -27,8 +27,8 @@ public class EndOfDaySummaryScript : MonoBehaviour
         TimeReward.GetComponent<TextMeshProUGUI>().text = $"{timeRewardValue}";
         Packages.GetComponent<TextMeshProUGUI>().text = $"{packageRewards}";
         PackagesLost.GetComponent<TextMeshProUGUI>().text = $"{packagesLostValue}";
-/*        Earned.GetComponent<TextMeshProUGUI>().text = $"{earnedValue}";
-        Total.GetComponent<TextMeshProUGUI>().text = $"{total}";*/
+        /*Earned.GetComponent<TextMeshProUGUI>().text = $"{earnedValue}";
+        Total.GetComponent<TextMeshProUGUI>().text = $"{total}";*/ //Unused statistics
     }
 
     public void StartDay()
