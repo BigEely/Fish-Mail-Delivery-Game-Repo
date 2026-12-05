@@ -12,9 +12,9 @@ public class EelEnemy: MonoBehaviour
     void Update()
     {
         transform.Translate(new Vector3(-8f, 0f, 0f) * Time.deltaTime);
-        if (transform.position.x <= -100)
+        if (transform.position.x <= -150)
         {
-            transform.position = new Vector3(100f, home_base.y, home_base.z);
+            transform.position = new Vector3(150f, home_base.y, home_base.z);
         }
     }
 
