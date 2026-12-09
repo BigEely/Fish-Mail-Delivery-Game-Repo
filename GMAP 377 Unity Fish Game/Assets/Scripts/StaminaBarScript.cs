@@ -29,7 +29,7 @@ public class StaminaBarScript : MonoBehaviour
     }
     public void AddStaminaFromEnergyBall()
     {
-        AddStamina(20.0f);
+        AddStamina(60.0f);
     }
 
     private void RemoveStamina(float StaminaChange)

@@ -36,11 +36,20 @@ public class PlayerControllerScript : MonoBehaviour
         trailRenderer = gameObject.GetComponent<TrailRenderer>();
     }
 
-    private void Update()
+/*    private void Update() //Moved to fixed update for fixing z drift testing
     {
         Swimming();
         Weight();
         stamina = staminaBarScript.GetStamina();
+    }*/
+
+    private void FixedUpdate()
+    {
+        Swimming();
+        Weight();
+        stamina = staminaBarScript.GetStamina();
+
+        transform.position = new Vector3(transform.position.x, transform.position.y, 0f); //PUT HERE TO STOP BUG PLEASE FIX
     }
 
     private void Swimming()
@@ -71,7 +80,7 @@ public class PlayerControllerScript : MonoBehaviour
         if (Mouse.current != null && Mouse.current.leftButton.isPressed && inWater)
         {
             isFastSwimming = Input.GetKey(KeyCode.Space) && stamina > 0;
-            float speed = isFastSwimming ? Mathf.Clamp(fastSwimSpeed * (GameManager.instance.FastSwimSpeedLevel * 1.2f) - weight, baseSwimSpeed * (GameManager.instance.BaseSwimSpeedLevel * 1.2f) + 5f, fastSwimSpeed * (GameManager.instance.FastSwimSpeedLevel * 1.2f)): baseSwimSpeed * (GameManager.instance.BaseSwimSpeedLevel * 1.2f);
+            float speed = isFastSwimming ? (fastSwimSpeed + GameManager.instance.FastSwimSpeedLevel * 7f - weight): (baseSwimSpeed + GameManager.instance.BaseSwimSpeedLevel * 5f - weight);
 
             //Move towards Cursor
             if (Vector3.Distance(currentPOS, mousePOS) > 1f)

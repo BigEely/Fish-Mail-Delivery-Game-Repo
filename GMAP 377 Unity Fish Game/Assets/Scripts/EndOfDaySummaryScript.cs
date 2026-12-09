@@ -13,7 +13,7 @@ public class EndOfDaySummaryScript : MonoBehaviour
 
     public void CalculateSummary(int collectedFlakes, int timeReward, int packageRewards, int totalPackageFlakes)
     {
-        int timeRewardValue = GameManager.instance.timeRemaining * 15; //15 fishflakes for each second
+        int timeRewardValue = GameManager.instance.timeRemaining * 1; //X fishflakes for each second
         int packagesLostValue = packageRewards - totalPackageFlakes;
         int earnedValue = collectedFlakes + timeRewardValue + packageRewards + packagesLostValue;
         int total = GameManager.instance.TotalFishFlakes + earnedValue;

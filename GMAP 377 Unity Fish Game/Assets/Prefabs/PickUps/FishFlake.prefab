@@ -126,4 +126,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 003421d2584ce3346bd15840a55c9b6b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FishFlakeScript
-  FishFlakeValue: 1
+  FishFlakeValue: 10

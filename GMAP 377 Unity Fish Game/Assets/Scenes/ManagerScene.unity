@@ -211,7 +211,9 @@ MonoBehaviour:
   - type: 0
     audioClip: {fileID: 8300000, guid: 52ded98ff5696084193c2f3363730acd, type: 3}
   - type: 1
-    audioClip: {fileID: 8300000, guid: 52ded98ff5696084193c2f3363730acd, type: 3}
+    audioClip: {fileID: 8300000, guid: 2a498ccb587f9a343bee8e257adcd7a0, type: 3}
+  - type: 2
+    audioClip: {fileID: 0}
   audioSource: {fileID: 553351535}
   loopingAudioSource: {fileID: 553351537}
   musicGroup: {fileID: 24300002, guid: 5232f1aba01c94041a2b0592946569d1, type: 2}

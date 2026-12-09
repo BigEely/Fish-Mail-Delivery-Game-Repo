@@ -15,6 +15,8 @@ public enum SoundType //To add more sounds, make more enums below and give type 
     */
     TitleMusic,
     GameMusic,
+    EndOfDayMusic,
+
 }
 
 [RequireComponent(typeof(AudioSource))]

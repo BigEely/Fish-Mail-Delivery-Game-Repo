@@ -122,17 +122,17 @@ public class GameManager : MonoBehaviour
                 SaveGame();
                 break;
             case GameState.game:
-                //StartCoroutine(SoundManager.MusicTransition(SoundType.GameMusic));
+                StartCoroutine(SoundManager.MusicTransition(SoundType.GameMusic));
                 hasCalculated = false;
                 SaveGame();
                 break;
             case GameState.endOfDay:
+                StartCoroutine(SoundManager.MusicTransition(SoundType.EndOfDayMusic));
                 if (!hasCalculated)
                 {
                     EndDay();
                     hasCalculated = true;
                 }
-
                 break;
             case GameState.pause:
                 SoundManager.onPauseMusic();
